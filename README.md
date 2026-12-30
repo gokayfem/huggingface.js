@@ -266,3 +266,25 @@ pnpm -r build
 ```
 
 This will generate ESM and CJS javascript files in `packages/*/dist`, eg `packages/inference/dist/index.mjs`.
+
+## Citing this fork
+
+For the original work, please cite [huggingface/huggingface.js](https://github.com/huggingface/huggingface.js) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2025huggingfacejs,
+  author       = {{huggingface/huggingface.js contributors} and Gökay Aydoğan},
+  title        = {{huggingface.js (gokayfem fork of huggingface/huggingface.js)}},
+  year         = {2025},
+  howpublished = {\url{https://github.com/gokayfem/huggingface.js}},
+  note         = {GitHub fork of huggingface/huggingface.js, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/huggingface.js}
+}
+```
+
+</details>
